@@ -96,3 +96,7 @@ tests/Mic.Tests/
 ```
 
 Calls go one way: `Commands` -> `Audio` -> `Shell`. The unit tests need no headset.
+
+## License
+
+[MIT](LICENSE)
